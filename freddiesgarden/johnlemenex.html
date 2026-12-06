@@ -3,6 +3,7 @@
   <link rel="stylesheet" href="styx/depths.css">
   <style>
     .page{
+      align-items: center;
       display: grid;
       grid-template-areas:
         "message image"
@@ -13,16 +14,18 @@
     .message{
       .grid-area: message;
     }
+    #signature{
+      justify-items: right
+    }
   </style>
   <title>403</title>
   <div class="page">
   <div class="message">
-    <p>You already know what happened to Zac. You don't want to end up like him, do you?</p>
-    <p>Don't look for things you don't want the answer to, and.. <br>..Don't be a hero.</p>
-    <small><p>-Your best bud, John.</p></small>
+    <p>You already know what happened to Zac. You don't want to end up like him, do you?<br>Don't look for things you don't want the answer to, and.. <br>..Don't be a hero.</p>
+    <br><p id="signature">-Your best bud, John.</p></small>
   </div>
   <div class="image">
-    <img src="J.gif">
+    <img src="J.gif" width="350px" height="350px">
   </div>
   </div>
 </head>
