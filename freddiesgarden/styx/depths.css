@@ -5,6 +5,10 @@ body{
   text-align: center;
 }
 
+p{
+  color: white;
+}
+
 /* OOC: Thanks to lambyland.net for this code */
 .message{
   display: flex;
