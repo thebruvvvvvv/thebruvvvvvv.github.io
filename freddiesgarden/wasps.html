@@ -13,6 +13,21 @@
   grid-template-areas:
    "info info image";
  }
+ .info{
+  grid-area: info;
+ }
+ .image{
+  grid-area: image;
+  grid-template-areas:
+   "main"
+   "caption";
+ }
+ .main{
+  grid-area: main;
+ }
+ .caption{
+  grid-area: caption;
+ }
 </style>
 </head>
  <div>
@@ -31,10 +46,10 @@
   <div>
    <img class="divider" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
    <p>These guys just suck. Period. :/ <br>I know it's wise coming from me of all people, but in my opinion, these insects just.. suck.<br>Though, if you like these guys, good for you.</p>
- </div>
+ </div><br>
   <article>
   <p class="info">Also known as umbrella wasps, they are somewhat of a nuisance. Though they won't really annoy you if you don't disturb their nest, <br> they make their nests in places with fruit trees. In case you want to avoid these guys, carry some repellent with you.</p>
-  <img src="paperwasp.png" alt="What a nuisance." width="250px">
+  <div class="image"<img src="paperwasp.png" width="250px" class="main"><p class="caption">What a nuisance.</p></div>
   </article>
     <img class="dividersmall" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
 </div>
