@@ -2,11 +2,26 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Freddie's Garden - Insects</title>
+ <title>Freddie's Garden - Poetry</title>
   <!-- The style.css file allows you to change the look of your web pages.
  If you include the next line in all your web pages, they will all share the same look.
  This makes it easier to make new pages for your site. -->
 <link href="style.css" rel="stylesheet" type="text/css" media="all">
+<style>
+.poetry{
+ display: grid;
+ grid-display-areas:
+  "header header";
+  "poem1 poem2";
+  "poem3 poem4";
+}
+.header{
+ grid-area: header;
+}
+.poem1{
+ grid-area: poem;
+}
+</style>
 </head>
  <div>
   <img class="divider" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
@@ -26,14 +41,19 @@
    <h2>HEADS UP!</h2> 
    <img src="WIP.gif">
    <p>This page's a perpetual work in progress. I'm constantly adding new haikus/poems/whatever. :P</p>
-   <div>
+   <img class="divider" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
+  </div>
    <br>
-   <div>
+   <div class="poetry">
+   <article class="header>
+   <img class="divider" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
    <h2>Haikus</h2>
    <img class="dividersmall" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
-     <div>
+   </article>
+     <div class="poem1">
        <h3>Chilopods</h3>
        <p>Chitin, hemolymph<br>crawling, they will forever<br>be a chilopod.</p>
      </div>
+   <img class="divider" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
   </div>
 </html>
