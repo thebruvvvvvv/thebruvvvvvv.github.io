@@ -10,9 +10,10 @@
 <style>
 .haikus{
  padding: 30px 60px 30px 60px;
- display: grid;
- grid-template-rows: 1fr 1fr;
- grid-template-columns: 1fr 1fr;
+ display: grid; 
+ grid-template-areas:
+  "haiku1 haiku2";
+  "haiku3 haiku4";
 }
 .header{
  grid-area: header;
@@ -59,7 +60,7 @@
    <h2>Haikus</h2>
    <img class="dividersmall" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
    </article>
-   <article class="haikus">
+   <article="haikus">
    <br>
      <div class="poem" id="haiku1">
        <h3>Chilopods</h3>
