@@ -8,21 +8,27 @@
  This makes it easier to make new pages for your site. -->
 <link href="style.css" rel="stylesheet" type="text/css" media="all">
 <style>
-.poetry{
+.haikus{
  display: grid;
  grid-display-areas:
   "header header";
-  "poem1 poem2";
-  "poem3 poem4";
+  "haiku1 haiku2";
+  "haiku3 haiku4";
 }
 .header{
  grid-area: header;
 }
-.poem1{
- grid-area: poem1;
+#haiku1{
+ grid-area: haiku1;
 }
-.poem2{
- grid-area: poem2;
+#haiku2{
+ grid-area: haiku2;
+}
+#haiku3{
+ grid-area: haiku3;
+}
+#haiku4{
+ grid-area: haiku4;
 }
 .poem{
  padding:50px;
@@ -53,25 +59,25 @@
   <br>
   <div>
    <img class="divider" src="divider.gif"
-   <article class="poetry">
+   <article class="haiku">
    <br>
    <article class="header">
    <h2>Haikus</h2>
    <img class="dividersmall" src="https://thebruvvvvvv.github.io/freddiesgarden/divider.gif">
    </article>
-     <div class="poem1 poem">
+     <div class="poem" id="haiku1">
        <h3>Chilopods</h3>
        <p>Chitin, hemolymph<br>crawling, they will forever<br>be a chilopod.</p>
      </div>
-     <div class="poem2 poem">
+     <div class="poem" id="haiku2">
        <h3>Spring</h3>
        <p>Wingbeats and zephyrs,<br>the scent of petrichor. You know <br>this is the spring season.</p>
      </div>
-        <div class="poem3 poem">
+     <div class="poem" id="haiku3">
        <h3>Moths</h3>
        <p>Attracted to light,<br>soft wings, admired by all,<br>that is the moth's way.</p>
      </div>
-        <div class="poem4 poem">
+     <div class="poem" id="haiku4">
        <h3>Underground</h3>
        <p>Under our loved world,<br>lay burrows, dens and creatures,<br>A whole other world.</p>
      </div>
