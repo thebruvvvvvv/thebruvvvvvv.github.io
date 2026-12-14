@@ -1,0 +1,42 @@
+body {
+  background-image: url('https://thebruvvvvvv.github.io/freddiesgarden/background.png');
+  color: #695650;
+}
+
+a {
+  color: #4d3e3c;
+}
+
+div, details {
+  max-width: 700px;
+  border: 3px solid #98b598;
+  background: #b6d1b6;
+  margin: auto;
+  text-align: center;
+}
+
+.divider {
+  height: auto;
+  width: 700px;
+  display: block;
+  object-fit: cover;
+  margin: auto;
+}
+
+.dividersmall {
+  height: auto;
+  width: 50%;
+  display: block;
+  object-fit: cover;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.odd {
+  color: #5f4c46;
+}
+
+.hidden {
+  color: #b6d1b6;
+}
